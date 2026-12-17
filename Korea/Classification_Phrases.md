@@ -1,8 +1,8 @@
 # South Korean GHS classification export — CLP-style phrase library
 
-**Status: draft for regulatory review.** 147 English classification rationale templates, not official Korean hazard statements. Select only when the applicable Korean criteria and supporting assessment establish the outcome. Ingredient relevance, mixture classification and SDS disclosure are distinct assessments.
+**Status: draft for regulatory review.** 162 English classification rationale templates, not official Korean hazard statements. Select only when the applicable Korean criteria and supporting assessment establish the outcome. Ingredient relevance, mixture classification and SDS disclosure are distinct assessments.
 
-**Basis:** MOEL Notice No. 2026-26 (24 April 2026), Annexes 1, 2 and 6 and relevant articles; Occupational Safety and Health Act. Original phrase wording, IDs, references and use conditions are preserved below.
+**Basis:** MOEL Notice No. 2026-26 (24 April 2026), Annexes 1, 2 and 6 and relevant articles; Occupational Safety and Health Act. Original phrase wording, IDs, references and use conditions are preserved below; KR-148–162 are concise SDS disclosure cut-off variants.
 
 ## A. Acute toxicity
 
@@ -721,3 +721,97 @@
 - **KR-147 — Not adopted**: EUH208 is not a Korean Annex 2 hazard statement. Assess sensitisation and SDS information requirements under Korean criteria (MOEL Notice 2026-26, Annex 1 §3.4; Annex 2; Art. 11(9)).
   - Reference: MOEL Notice 2026-26, Annex 1 §3.4; Annex 2; Art. 11(9)
   - Use only when / review note: Do not treat as permission to omit sensitiser information.
+
+## F. Generic cut-off limits (SDS disclosure)
+
+These concise, searchable variants supplement KR-126–139 and include the physical-hazard information threshold in Article 11(9). They do not establish exclusion from mixture classification calculations. Use only after confirming the relevant hazard and concentration; apply the lowest applicable disclosure limit when more than one hazard applies.
+
+### Physical hazards
+
+- **KR-148 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Physical hazards (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9)).
+  - Reference: MOEL Notice 2026-26, Art. 11(9)
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Acute Toxicity
+
+- **KR-149 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Acute Toxicity (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Skin corrosion/irritation
+
+- **KR-150 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Skin corrosion/irritation (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Serious eye damage/eye irritation
+
+- **KR-151 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Serious eye damage/eye irritation (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Respiratory sensitisation
+
+- **KR-152 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Respiratory sensitisation (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Skin sensitisation
+
+- **KR-153 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Skin sensitisation (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Germ cell mutagenicity Cat. 1A / 1B
+
+- **KR-154 — Ingredient below generic cut-off** (Cat. 1A / 1B): Ingredient is below the generic SDS disclosure cut-off limit for Germ cell mutagenicity Cat. 1A / 1B (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Germ cell mutagenicity Cat. 2
+
+- **KR-155 — Ingredient below generic cut-off** (Cat. 2): Ingredient is below the generic SDS disclosure cut-off limit for Germ cell mutagenicity Cat. 2 (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Carcinogenicity
+
+- **KR-156 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Carcinogenicity (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Reproductive toxicity
+
+- **KR-157 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Reproductive toxicity (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### STOT SE
+
+- **KR-158 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for STOT SE (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### STOT RE
+
+- **KR-159 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for STOT RE (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Aspiration hazard
+
+- **KR-160 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Aspiration hazard (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Aquatic hazard
+
+- **KR-161 — Ingredient below generic cut-off** (Cat. All): Ingredient is below the generic SDS disclosure cut-off limit for Aquatic hazard (<1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
+
+### Ozone layer hazard
+
+- **KR-162 — Ingredient below generic cut-off** (Cat. 1): Ingredient is below the generic SDS disclosure cut-off limit for Ozone layer hazard (<0.1%) within the mixture (MOEL Notice 2026-26, Art. 11(9); Annex 6).
+  - Reference: MOEL Notice 2026-26, Art. 11(9); Annex 6
+  - Use only when / review note: SDS information only. Check all applicable hazards and use the lowest applicable limit; confirm other duties including Article 11(11) and Section 15. Not an ingredient exclusion from mixture classification or a final non-classification finding.
